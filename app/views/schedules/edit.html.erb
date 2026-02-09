@@ -1,0 +1,12 @@
+<div class="page">
+  <div class="form-card">
+    <h1 class="form-title">予定編集</h1>
+
+    <%= render "form", schedule: @schedule, submit_label: "更新する" %>
+
+    <div class="form-actions">
+      <%= link_to "詳細へ戻る", schedule_path(@schedule), class: "btn-primary" %>
+      <%= link_to "一覧へ戻る", schedules_path, class: "btn-primary" %>
+    </div>
+  </div>
+</div>

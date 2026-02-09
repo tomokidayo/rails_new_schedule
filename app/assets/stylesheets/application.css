@@ -13,3 +13,152 @@
  *= require_tree .
  *= require_self
  */
+
+ .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px 16px;
+  }
+  
+  .page-title {
+    font-size: 24px;
+    margin-bottom: 8px;
+  }
+  
+  .page-info {
+    color: #555;
+    margin-bottom: 16px;
+  }
+  
+  .actions {
+    margin-bottom: 24px;
+  }
+  
+  .btn-primary {
+    background: #4F46E5;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+  }
+  
+  .section-title {
+    margin-bottom: 12px;
+  }
+  
+  /* table */
+  .schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+  }
+  
+  .schedule-table th {
+    background: #F3F4F6;
+    text-align: left;
+    padding: 10px;
+  }
+  
+  .schedule-table td {
+    padding: 10px;
+    border-bottom: 1px solid #E5E7EB;
+  }
+  
+  .schedule-table tr:hover {
+    background: #F9FAFB;
+  }
+  
+  .schedule-table td.actions a {
+    margin-right: 8px;
+    text-decoration: none;
+  }
+  
+  .schedule-table a.danger {
+    color: #DC2626;
+  }
+
+  .detail-card {
+    background: white;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.08);
+  }
+  
+  .detail-title {
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+  
+  .detail-meta {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 20px;
+    color: #555;
+  }
+  
+  .label {
+    display: block;
+    font-size: 12px;
+    color: #6B7280;
+    margin-bottom: 4px;
+  }
+  
+  .detail-memo {
+    margin-bottom: 24px;
+  }
+  
+  .memo-box {
+    background: #F9FAFB;
+    border: 1px solid #E5E7EB;
+    padding: 12px;
+    border-radius: 6px;
+  }
+  
+  .detail-actions {
+    display: flex;
+    gap: 12px;
+  }
+
+  .form-card {
+    background: white;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.08);
+  }
+  
+  .form-title {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+  
+  .form-group {
+    margin-bottom: 16px;
+  }
+  
+  .form-group.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .input {
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #D1D5DB;
+  }
+  
+  .form-submit {
+    margin-top: 24px;
+  }
+  
+  .form-actions {
+    margin-top: 24px;
+    display: flex;
+    gap: 12px;
+  }
+  
+  .btn-link {
+    color: #4F46E5;
+    text-decoration: none;
+  }
