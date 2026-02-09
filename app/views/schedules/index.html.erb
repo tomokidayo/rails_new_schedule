@@ -1,0 +1,52 @@
+
+<div class="page">
+<h1 class="page-title">スケジュール管理アプリ</h1>
+
+
+<div class="page-info">
+  <p>本日：<%= Time.zone.today.strftime("%Y/%m/%d") %></p>
+  <p>予定合計：<%= @schedules.count %>件</p>
+</div>
+
+<div class="actions">
+  <%= link_to "新規作成", new_schedule_path, class: "btn-primary" %>
+</div>
+
+<h2 class ="section-title">予定一覧</h2>
+
+<table class="schedule-table">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>タイトル</th>
+      <th>開始日</th>
+      <th>終了日</th>
+      <th>終日</th>
+      <th>更新日時</th>
+      <th>操作</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <% @schedules.each do |schedule| %>
+      <tr>
+        <td><%= schedule.id %></td>
+        <td><%= schedule.title %></td>
+        <td><%= schedule.start_date.strftime("%Y/%m/%d") %></td>
+        <td><%= schedule.finish_date.strftime("%Y/%m/%d") %></td>
+        <td><%= schedule.all_day ? "○" : "" %></td>
+        <td><%= schedule.updated_at.strftime("%Y/%m/%d %H:%M") %></td>
+        <td>
+           <%= link_to "詳細", schedule_path(schedule) %>
+          <%= link_to "編集", edit_schedule_path(schedule) %>
+          <%= link_to "削除",
+            schedule_path(schedule),
+            data: { turbo_method: :delete, turbo_confirm: "予定を削除しますか？" } %>
+
+        </td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
+</div>
